@@ -1,0 +1,1 @@
+Placeholder file for creating viral AI-driven short-form content.

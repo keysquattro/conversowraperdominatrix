@@ -1,0 +1,1 @@
+Placeholder file for interactive lessons on AI-assisted copywriting.
